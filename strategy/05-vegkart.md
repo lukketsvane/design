@@ -87,6 +87,4 @@ kjelder i `research/2026-07-06-produsent-*.md`.
 Dagleg skisse · vekentleg verkstadøkt + loggnotat · månadleg publisert
 tekst · kvartalsvis fysisk objekt + vegkart-revisjon · årleg milepæl.
 
-Den månadlege teksten er frå no styrt av månadsplanen i
-`writing/case-ideliste-designopproret.md` (it. 17): sep = leskuret,
-okt = benken, nov = Helsenorge, des = motcasen (panteautomaten).
+Planen for hausten 2026 ligg i `writing/case-ideliste-designopproret.md`.

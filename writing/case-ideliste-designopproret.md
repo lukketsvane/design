@@ -11,7 +11,6 @@
 
 | Mnd | Case | Kvifor denne no |
 |---|---|---|
-| Sep | #1 Leskuret (utkast klart) | Ferdig skriven; ventar berre på foto |
 | Okt | #2 Benken med midtarmlene (K1) | Held fram tråden «kroppen i offentleg rom»; sterkast omhug-kopling |
 | Nov | #3 Helsenorge/den digitale døra (K16) | Manifest-prinsipp 2 («du MÅ bruke») demonstrert digitalt |
 | Des | #4 Motcasen: gjort rett (K2) | Manifestløftet om å feire det gode; primærkandidat panteautomaten (ankra kjelder), sekundær Vestre/Munch-benken |
@@ -214,8 +213,7 @@ du). Foto krevjande, karusell ber det. **Skår:** 1·1·3·3·2 = **10/15**
 
 ## Tilråding (v0.2, konsolidert)
 
-1. **Case #2 = K1 Benken** (utkast i august, publisering oktober;
-   naturleg par med leskuret: *gløymd* omsorg vs. *våpengjord* omsorg).
+1. **Case #2 = K1 Benken** (utkast i august, publisering oktober).
 2. **Case #3 = K16 Helsenorge** (november; fyrste digitale case, treng
    kjelderesearch fyrst).
 3. **Case #4 = K2 Panteautomaten som motcase** (desember; manifestløftet).
