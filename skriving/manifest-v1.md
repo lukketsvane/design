@@ -20,5 +20,3 @@ Notion (page_id 3951c681-5f78-8190-a0f4-c0a97a1d2ae0). Fase: **Klar**.
 ## Publisering (`[TRENG IVER]`)
 
 Kanalar per Skriveprosjekt-raden: eigen nettstad + @designopproret.
-Manifestet bør publiserast saman med Case #1 (utkast under arbeid) slik
-at metoden er demonstrert same dag som han er lova.

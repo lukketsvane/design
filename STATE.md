@@ -48,8 +48,7 @@ referanse. Tre nye keramikk-objekt i Verkstad. Flaggskip-rad i Vegkart.
 ## Neste handling
 
 Iterasjon 10: skriv full designbrief for eit av keramikk-objekta
-(kråkebolle-skjerm) med printbudsjett tilpassa wet clay; ELLER redo Case #1
-(kritikk-sporet, feila under Fable-grensa).
+(kråkebolle-skjerm) med printbudsjett tilpassa wet clay.
 
 ## Blokkert / treng Iver
 
