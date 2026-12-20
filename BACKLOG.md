@@ -6,8 +6,6 @@ Loopen konsumerer ovanfrå. `[TRENG IVER]` = berre mennesket.
 
 1. [ ] `[TRENG IVER]` Vel arbeidsnamn — trengst i Salone-skjemaet.
 2. [ ] `[TRENG IVER]` Start Knagg #1-printinga denne veka (kritisk sti).
-3. [ ] `[TRENG IVER]` Fotografer eit konkret leskur (med adresse, helst i
-   regn/vind) — trengst før Case #1 kan publiserast.
 4. [ ] `[TRENG IVER]` AHO-kontakt steg 1: meld deg som informant hjå
    Trym Abrahamsen (Applied Formgiving-ph.d.) — sjå
    `research/2026-07-06-aho-miljoet.md`.
@@ -31,5 +29,5 @@ Loopen konsumerer ovanfrå. `[TRENG IVER]` = berre mennesket.
 - [x] It. 6: Søknadspakke → `briefs/soknadspakke-2026.md` + Notion-side
 - [x] It. 7: Manifest v1.0 Revisjon→Klar (i Notion; git-committen vart tom)
 - [x] It. 8: Synk/Meta — drift retta, branch-referansar oppdaterte etter PR #1
-- [x] It. 9: Case #1 «Leskuret som ikkje gjev le» → `writing/case-01-leskuret.md` + Notion (Fase: Utkast)
+- [x] It. 9. Det første utkastet er teke ut av skriveplanen.
 - [x] It. 10: AHO-miljøet → `research/2026-07-06-aho-miljoet.md`
